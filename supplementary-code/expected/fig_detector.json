@@ -1,0 +1,33 @@
+{
+ "strip_phase_deg": 182.0,
+ "single_exposure_pct": [
+  -1.4486463755434276,
+  2.886921328262182
+ ],
+ "dj_over_jD_norm": 0.46260362091416096,
+ "dj_energy_fraction_in_core": 0.7820006060223849,
+ "core_pixel_fraction_of_detector": 0.1394500732421875,
+ "core_pixel_fraction_of_pupil_images": 0.3207229338480435,
+ "total_flux_modulation_pct": 0.2517817240031987,
+ "peak_cross_term_over_peak_bright": 0.10570138147836465,
+ "pS_pct": 0.14752009669471747,
+ "dj_norm2_over_jD_norm2_range": [
+  0.13912135997183434,
+  0.21408529128844964
+ ],
+ "dj_projection_on_jD_range": [
+  -0.02878326984751678,
+  0.013943448089717788
+ ],
+ "band_half_width_px": 12,
+ "band_area_fraction_of_pupil_image": 0.23732612105687953,
+ "band_share_signal": 0.6764327114682271,
+ "band_share_interference": 0.7317201941637304,
+ "band_share_leaked_power": 0.8056282518140175,
+ "band_share_bright_power": 0.17074131380766788,
+ "signal_even_share_under_mirror": 8.426967519615385e-30,
+ "dj_even_share_under_mirror_range": [
+  0.9687814726963421,
+  0.9737661922043106
+ ]
+}
